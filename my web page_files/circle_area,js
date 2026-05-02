@@ -1,0 +1,5 @@
+ const r=10;
+        const area=22/7*r*r;
+        const c ="the area of a cricle with a radius of"       
+        console.log(c  +  r  + " is "  +  area + "..."); 
+        
